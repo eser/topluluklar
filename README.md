@@ -65,6 +65,7 @@
 - 🦀 [Türkiye Rust Community](https://bento.me/turkiye-rust-community): Türkiye Rust Dili Topluluğu
 - 🧱 [Laravel Türkiye](https://discord.gg/invite/laravel-turkiye-901589011192238100): Laravel Türkiye Discord Topluluğu
 - 🧱 [Laravel Türkiye Forum](https://laravel.gen.tr): Laravel Türkiye Forum Topluluğu
+- 🌐 [DevHub](https://devhub.com.tr/): Türkiye'deki yazılımcı topluluğu; geliştiriciler şehir şehir, proje paylaşımı ve soru-cevap
 
 ## Diğer Siber Güvenlik Toplulukları
 
